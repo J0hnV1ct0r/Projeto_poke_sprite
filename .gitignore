@@ -32,6 +32,8 @@ poke_sprite/**/*.pth
 /poke_sprite/processed/
 /poke_sprite/processed_masked/
 /poke_sprite/masks/
+/poke_sprite/processed_rgb_96/
+/poke_sprite/masks_rgb_96/
 
 # Historicos regenerados pelos treinamentos
 /poke_sprite/*_history.csv
@@ -39,3 +41,9 @@ poke_sprite/**/*.pth
 # Copias locais de resultados e checkpoints de experimentos
 /resultados/*
 !/resultados/publicados/
+
+# Dados gerados pelo experimento NVAE em escala de cinza
+/poke_sprite/grayscale/
+/poke_sprite/dataset_gray_96_first_type.csv
+/poke_sprite/checkpoints_nvae_v2/
+/nvae_checkpoints/
