@@ -1,0 +1,20 @@
+{
+  "source_notebook": "NVPokemonMaster_copia.ipynb",
+  "seed": 42,
+  "variants": [
+    "watershed"
+  ],
+  "image_size": 96,
+  "batch_size": 8,
+  "max_epochs": 100,
+  "patience": 15,
+  "watershed_weight": 0.05,
+  "generation_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "generation_temperature": 0.8,
+  "selection": "minimum val_common",
+  "data": "raw RGBA 96x96; alpha mask; original dataset_split.csv"
+}
