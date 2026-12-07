@@ -45,6 +45,7 @@ poke_sprite/**/*.pth
 # Dados gerados pelo experimento NVAE em escala de cinza
 /poke_sprite/grayscale/
 /poke_sprite/grayscale_gmm_18types/
+/poke_sprite/grayscale_gmm_18types_adjusted_v2/
 /poke_sprite/dataset_gray_96_first_type.csv
 /poke_sprite/checkpoints_nvae_v2/
 /nvae_checkpoints/
